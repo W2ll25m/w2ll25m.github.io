@@ -102,6 +102,7 @@ footer{
 }
 .text_wrapper{
     display: block;
+    text-align: left;
 }
 .image_wrapper{
     text-align: center;

@@ -150,6 +150,9 @@
                                 <li>
                                     HTML
                                 </li>   
+                                <li>
+                                    Matlab
+                                </li>
                             </ul>    
                         </li>
                     </ul>
@@ -191,7 +194,7 @@
             </div>
             <div class="subbox_full_img">
                 <div class="text_wrapper">
-                    <u><h2>Circle radius and center estimation</h2></u>
+                    <u><h2>Probability : Circle radius and center estimation</h2></u>
                     <p>
                         With a set of points representing the results of an experiment, if we know that the result is a circle, we can estimate the parameters R (radius) and G (center) of the circle by doing uniform random draws of R and G in a certain interval. We can compare the results of this method against the simple way of estimating the parameters of the circle, by calculating the barycenter and the average distance of the points to it.
                     </p>
@@ -205,7 +208,66 @@
             </div>
             <div class="subbox_full_img">
                 <div class="text_wrapper">
-                    <u><h2>Guessing game</h2></u>
+                    <u><h2>Statistics : Estimation of a line's parameters</h2></u>
+                    <p>
+                        With a set of points randomly drawn near a line, we can estimate its parameters with numerous methods that we can compare. The first is by maximizing the likelihood of the parameters of the line's parametric equation. The second by using the least squares method. For the third and the fourth, we also maximize the likelihood and use the least squares method but with the cartesian equation for the line. Only the first three methods have been successfully implemented.
+                    </p>
+                </div>
+                <p>
+                    <div class="image_wrapper">
+                        <img src="images/TP1_Stats.jpg" class="full_img_content">
+                        <small>Simulation done in Matlab for maximizing the likelihood using the parametric equation (right) and the cartesian equation (left).</small>
+                    </div>
+                </p>
+                <p>
+                    <div class="image_wrapper">
+                        <img src="images/TP1_Stats_2.jpg" class="full_img_content">
+                        <small>Simulation done in Matlab. Result for the least squares method for the parametric equation.</small>
+                    </div>
+                </p>
+                <div class="text_wrapper">
+                    <p>
+                        We can also try to estimate the parameters of two lines. But we cannot generalize our detection method for one line. We need to establish wich points belong to wich line. For that, we can maximize the likelihood and then use the least square method, that we can iterate.
+                    </p>
+                </div>
+                <p>
+                    <div class="image_wrapper">
+                        <img src="images/TP2_Stats.jpg" class="full_img_content">
+                        <small>Simulation done in Matlab. Beginning from the right, the first image is using two times the estimation of one line by maximizing the likelihood. The second image represents points that have been partitioned by maximizing the likelihood and the parameters of the lines that are then established using the least square method. With the third image, we iterate an algorithm that updates the class of each points.</small>
+                    </div>
+                </p>
+            </div>
+            <div class="subbox_full_img">
+                <div class="text_wrapper">
+                    <u><h2>Data Analysis : SVM</h2></u>
+                    <p>
+                        For a set of data points lineary seperable, we can use the SVM method to draw a frontier betwin classes to be able to class new data points.
+                    </p>
+                </div>
+                <p>
+                    <div class="image_wrapper">
+                        <img src="images/TP4_Analyse_Donnees.jpg" class="full_img_content">
+                        <small>Simulation done in Matlab. On the left, the image with the training dataset and on the right, the left, the validation dataset.</small>
+                    </div>
+                </p>
+            </div>
+            <div class="subbox_full_img">
+                <div class="text_wrapper">
+                    <u><h2>Data analysis : Decision tree</h2></u>
+                    <p>
+                        We classify a point in a dataset by using decision trees. It is based on the caracteristics of the element studied. For that, we train our tree on element of a training dataset using the caracteristics of compactness and contrast.
+                    </p>
+                </div>
+                <p>
+                    <div class="image_wrapper">
+                        <img src="images/TP6_Analyse_Donnees.jpg" class="full_img_content">
+                        <small>Simulation done in Matlab. On the left, the result of the training dataset and on the right the result of the validation dataset.</small>
+                    </div>
+                </p>
+            </div>
+            <div class="subbox_full_img">
+                <div class="text_wrapper">
+                    <u><h2>Ada Coding : Guessing game</h2></u>
                     <p>
                         The computer has to guess in the least attempts possible the number that the player (the user) has chosen between 1 and 999 by only asking if the number that he proposed is correct, too small or too big. It has to ask if the player has chosen a number at the start of each turn and if the player wants to continue at the end. It uses dichotomy to guess the number and the program has been developed using the program refinement method to fulfil the specifications given.
                     </p>
